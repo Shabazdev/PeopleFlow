@@ -1,0 +1,6 @@
+{
+  "name": "PeopleFlow - HR & Payroll SaaS",
+  "description": "Professional HR and Payroll SaaS with complete employee lifecycle, attendance, leave, shift management, automated payroll calculation, documents, role permissions, and robust reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
